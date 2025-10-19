@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="nav-dots">
+        <div class="dot active"></div>
+        <div class="dot"></div>
+    </div>
+
+
+<div class="dashboard">
+    <div class="card detection-card">
+        <div class="detection-box">
+            <button class="btn btn-primary">Detect Automatically</button>
+            <button class="btn btn-secondary">Search Manually</button>
+        </div>
+    </div>
+
+    <div class="card weather-card">
+        <div class="main-weather">
+            <div>
+                <div class="weather-header">Tuesday</div>
+                <div class="weather-date">09 Jan 2025</div>
+                <div class="weather-location">Biarritz, FR</div>
+            </div>
+            <div class="weather-main">
+                <div class="weather-icon">☀️</div>
+                <div>
+                    <div class="weather-temp">29 °C</div>
+                    <div class="weather-condition">Sunny</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="forecast-panel">
+            <div class="forecast-box">
+                <div class="forecast-item">
+                    <div class="forecast-icon">☀️</div>
+                    <div class="forecast-day">Tue</div>
+                    <div class="forecast-temp">30 °C</div>
+                </div>
+                <div class="forecast-item">
+                    <div class="forecast-icon">🌤️</div>
+                    <div class="forecast-day">Wed</div>
+                    <div class="forecast-temp">32 °C</div>
+                </div>
+                <div class="forecast-item">
+                    <div class="forecast-icon">🌧️</div>
+                    <div class="forecast-day">Thu</div>
+                    <div class="forecast-temp">06 °C</div>
+                </div>
+                <div class="forecast-item">
+                    <div class="forecast-icon">☀️</div>
+                    <div class="forecast-day">Fri</div>
+                    <div class="forecast-temp">30 °C</div>
+                </div>
+            </div>
+            <button class="change-location-btn">Change Location</button>
+        </div>
+    </div>
+</div>
+
+<div class="bottom-buttons">
+    <button class="bottom-btn">Static State</button>
+    <button class="bottom-btn">Test Input Status 1</button>
+    <div class="input-group">
+    <input type="text" placeholder="Text input state clicked">
+        <button>Search</button>
+    </div>
+</div>
+
+
+</body>
+</html>
